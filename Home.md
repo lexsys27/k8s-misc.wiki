@@ -27,6 +27,8 @@ Different Links
 
 Some good advice on [k8s patterns][10]
 
+[Source of reading][11] about kubernetes ecosystem: awesome-kubernetes
+
 [3]: https://blog.cloudflare.com/introducing-cfssl/
 [4]: https://github.com/cloudflare/cfssl
 [5]: https://github.com/kubernetes/minikube
@@ -35,3 +37,4 @@ Some good advice on [k8s patterns][10]
 [8]: https://github.com/containous/traefik
 [9]: https://linkerd.io/
 [10]: https://github.com/gravitational/workshop/blob/master/k8sprod.md
+[11]: https://github.com/ramitsurana/awesome-kubernetes
