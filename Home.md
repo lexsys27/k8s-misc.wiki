@@ -23,9 +23,12 @@ Different Links
 
 [Traefik][8] - reverse proxy for k8s. Why to use it instead of `nginx-ingress`?
 
+[Linkerd][9] - service discovery used by Monzo
+
 [3]: https://blog.cloudflare.com/introducing-cfssl/
 [4]: https://github.com/cloudflare/cfssl
 [5]: https://github.com/kubernetes/minikube
 [6]: https://github.com/kubernetes/charts
 [7]: https://deis.com/blog/2016/kubernetes-illustrated-guide/
 [8]: https://github.com/containous/traefik
+[9]: https://linkerd.io/
