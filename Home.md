@@ -25,6 +25,8 @@ Different Links
 
 [Linkerd][9] - service discovery used by Monzo
 
+Some good advice on [k8s patterns][10]
+
 [3]: https://blog.cloudflare.com/introducing-cfssl/
 [4]: https://github.com/cloudflare/cfssl
 [5]: https://github.com/kubernetes/minikube
@@ -32,3 +34,4 @@ Different Links
 [7]: https://deis.com/blog/2016/kubernetes-illustrated-guide/
 [8]: https://github.com/containous/traefik
 [9]: https://linkerd.io/
+[10]: https://github.com/gravitational/workshop/blob/master/k8sprod.md
