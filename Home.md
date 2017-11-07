@@ -21,8 +21,11 @@ Different Links
 
 [Children's Illustrated Guide to Kubernetes][7] - how to explain a child what k8s is
 
+[Traefik][8] - reverse proxy for k8s. Why to use it instead of `nginx-ingress`?
+
 [3]: https://blog.cloudflare.com/introducing-cfssl/
 [4]: https://github.com/cloudflare/cfssl
 [5]: https://github.com/kubernetes/minikube
 [6]: https://github.com/kubernetes/charts
 [7]: https://deis.com/blog/2016/kubernetes-illustrated-guide/
+[8]: https://github.com/containous/traefik
