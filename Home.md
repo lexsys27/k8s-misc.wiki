@@ -15,5 +15,14 @@ Different Links
 
 `cfssl` tool from Cloud Flare helps with generating certificate bundles. The [blog post][3] describes reasoning behing this tool development and code can be found in [projects github][4]
 
+[Minicube][5] - run k8s single-node cluster in the vm on the laptop
+
+[Helm charts][6] - kurated list of applications running on top of k8s
+
+[Children's Illustrated Guide to Kubernetes][7] - how to explain a child what k8s is
+
 [3]: https://blog.cloudflare.com/introducing-cfssl/
 [4]: https://github.com/cloudflare/cfssl
+[5]: https://github.com/kubernetes/minikube
+[6]: https://github.com/kubernetes/charts
+[7]: https://deis.com/blog/2016/kubernetes-illustrated-guide/
